@@ -50,7 +50,7 @@
 * As a user that is only human, I'd like to be able to optionally describe in detail the general steps required to execute a complicated dish
     * I'd like to be able to use a large rich text field to create a procedure in as many words as I'd like
 
-* As a user that is prone to forgetting, I'd like to be able to optionally view the procedure on the same page as the ingredients
+* As a user that is prone to forgetting, I'd like to be able to optionally view the procedure on the same page as the ingredients via a show/hide toggle
 
 * As a user that makes mistakes occasionally, I'd like to be able to edit the procedure via the same rich text field
 
