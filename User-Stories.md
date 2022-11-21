@@ -50,8 +50,13 @@
 * As a user that is only human, I'd like to be able to optionally describe in detail the general steps required to execute a complicated dish
     * I'd like to be able to use a large rich text field to create a procedure in as many words as I'd like
 
-* As a user that is prone to forgetting, I'd like to be able to optionally view the procedure on the same page as the ingredients via a show/hide toggle
+* As a user that is prone to forgetting, I'd like to be able to optionally view the procedure on the same page as the ingredients
 
 * As a user that makes mistakes occasionally, I'd like to be able to edit the procedure via the same rich text field
 
 * As a user that is paranoid about their secret tricks being stored online, I'd like to be able to delete the procedure
+
+
+## Search
+
+* As a user that doesn't have time to sift through hundreds of recipes, I'd like to be able to search for the recipe I am looking for via their title and/or tags
