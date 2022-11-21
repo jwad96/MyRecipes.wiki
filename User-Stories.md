@@ -23,7 +23,7 @@
 ## Ingredients
 
 * As a user with lots of recipes, I'd like to be able to create a list of ingredients for a particular dish via a form 
-    * the form should have however many fields I like, one for each ingredient I have in mind
+    * the form should allow me to create additional fields for every ingredient that I have in mind
     * the form should have a submit button available after the final field
     * each ingredient field should provide me with a variety of options
         * I should be able to specify whether I want to record the measurements by volume or mass
