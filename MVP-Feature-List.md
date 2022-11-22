@@ -17,3 +17,11 @@ MyRecipes is an app where users can share and view their favorite recipes
 ## 4. Notes
 * Logged in users can post/edit/delete notes
 * Notes can be viewed by any user
+
+## 5. Ratings
+* Logged in users can rate/change their rating on any particular recipe
+* Ratings will be added to total recipe ratings, which can be viewed by any user
+
+## 6. Helpful notes
+* Logged in users can mark/unmark notes as helpful
+* Helpful marks can be viewed by any user
