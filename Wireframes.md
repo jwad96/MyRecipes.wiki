@@ -13,4 +13,4 @@
 
 ## Recipe Notes (bottom half of recipe page)
 
-<img src="https://github.com/jwad96/aa/blob/main/assets/wireframe-recipe-description.png?raw=true" />
+<img src="https://github.com/jwad96/aa/blob/main/assets/wireframe-recipe-ingredients-procedure.png?raw=true" />
