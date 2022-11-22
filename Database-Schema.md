@@ -1,1 +1,1 @@
-<img width="1000" alt="database schema" src="https://raw.githubusercontent.com/jwad96/aa/main/db-image.png?token=GHSAT0AAAAAABWCAD73ZF2L4I6H4NXK5X4UY34FMDQ" />
+<img alt="database schema" src="https://raw.githubusercontent.com/jwad96/MyRecipes/main/assets/db-schema.png?token=GHSAT0AAAAAABWCAD72XJEF5NIFDGZHQLVMY34O2NA" />
